@@ -1,0 +1,18 @@
+{
+    "name": "local-ai-agent-monorepo",
+    "version": "1.0.0",
+    "description": "Monorepo for Local AI Agent",
+    "private": true,
+    "workspaces": [
+        "frontend"
+    ],
+    "scripts": {
+        "frontend:dev": "npm run dev --workspace=frontend",
+        "frontend:build": "npm run build --workspace=frontend",
+        "backend:dev": "cd backend && python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt && python3 app.py",
+        "backend:setup": "cd backend && python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC"
+}
